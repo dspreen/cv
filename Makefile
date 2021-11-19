@@ -20,9 +20,9 @@ MEXT = md
 SDIR = markdown/
 
 ## All markdown files in the working directory
-PDFSRC = $(SDIR)/1-CV.md $(SDIR)/2-Education.md $(SDIR)/3a-Employment.md $(SDIR)/4-Publications.md $(SDIR)/5-Grants\ and\ Fellowships.md $(SDIR)/6-Conference\ Participation.md $(SDIR)/7-Teaching\ Experience.md $(SDIR)/8-Media\ Coverage.md $(SDIR)/9-DepartmentalUniversity\ Service.md $(SDIR)/10-Languages.md $(SDIR)/11-Technical\ Skills.md $(SDIR)/13-References.md
+PDFSRC = $(SDIR)/1-CV.md $(SDIR)/2-Education.md $(SDIR)/3a-Employment.md $(SDIR)/4-Publications.md $(SDIR)/5-Grants\ and\ Fellowships.md $(SDIR)/6-Conference\ Participation.md $(SDIR)/7-Teaching\ Experience.md $(SDIR)/8-Media\ Coverage.md $(SDIR)/9-Peer\ Review.md $(SDIR)/10-DepartmentalUniversity\ Service.md $(SDIR)/11-Languages.md $(SDIR)/12-Professional\ Affiliations.md $(SDIR)/13-References.md
 
-HTMLSRC = $(SDIR)/2-Education.md $(SDIR)/3b-Employment-html.md $(SDIR)/4-Publications.md $(SDIR)/5-Grants\ and\ Fellowships.md $(SDIR)/6-Conference\ Participation.md $(SDIR)/7-Teaching\ Experience.md $(SDIR)/8-Media\ Coverage.md $(SDIR)/10-Languages.md $(SDIR)/11-Technical\ Skills.md
+HTMLSRC = $(SDIR)/2-Education.md $(SDIR)/3b-Employment-html.md $(SDIR)/4-Publications.md $(SDIR)/5-Grants\ and\ Fellowships.md $(SDIR)/6-Conference\ Participation.md $(SDIR)/7-Teaching\ Experience.md $(SDIR)/8-Media\ Coverage.md
 
 
 all:	clean html pdf

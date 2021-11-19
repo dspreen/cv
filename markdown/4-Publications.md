@@ -1,6 +1,15 @@
 ### PUBLICATIONS
 
+**Articles and Book Chapters**
+
+`2022` “Signal Strength Excellent in West Germany: Radio Tirana, European Maoist Internationalism and Its Disintegration in the Global Seventies” in *European Review of History: Revue Européenne d’histoire*, August 2022, forthcoming
+
+`2022` “Radical Protest or Shadow Diplomacy: The Decolonization of Zimbabwe and West German Maoism, 1960-1980,” in *Rethinking Social Movements after 68: Selves and Solidarities in West Germany and Beyond* edited by Belinda Davis, Friederike Brühöfener, and Stephen Milder. New York: Berghahn Books, 2022, forthcoming
+
+
 **Book and Conference Reviews**
+
+`2021` Review of *"Schwarze Schwester Angela": Die DDR und Angela Davis*, by Sophie Lorenz. *H-Soz-Kult*, November 13, <http://www.hsozkult.de/publicationreview/id/reb-50057>
 
 `2020` Review of *What Remains: Everyday Encounters with the Socialist Past in Germany*, by Jonathan P. G. Bach. *H-Socialisms*, August, <https://www.h-net.org/reviews/showpdf.php?id=52342>
 
@@ -14,11 +23,4 @@
 
 `2014` Review of “Between Dictatorship and Dissent: Ideology, Legitimacy, and Human Rights in East Germany, 1945-1990,” by Ned Richardson-Little.
 *Dissertation Reviews*, November 6, <http://dissertationreviews.org/archives/10364>
-
-**Manuscripts in Preparation**
-
-`2020` “Signal Strength Excellent: Radio Tirana, Maoist Internationalism and its Disintegration in the Global Seventies” (under review for *European Review of History/Revue européenne d'histoire*)
-
-`2020` “Radical Protest or Shadow Diplomacy? West German Maoists and the Zimbabwe African National Union” (submitted for edited volume *Social Movements after 1968*)
-
 
