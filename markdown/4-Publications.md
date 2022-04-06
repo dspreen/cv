@@ -2,7 +2,7 @@
 
 **Articles and Book Chapters**
 
-`2022` “Signal Strength Excellent in West Germany: Radio Tirana, European Maoist Internationalism and Its Disintegration in the Global Seventies” in *European Review of History: Revue Européenne d’histoire*, August 2022, forthcoming
+`2022` “Signal Strength Excellent in West Germany: Radio Tirana, European Maoist Internationalism and Its Disintegration in the Global Seventies” in *European Review of History: Revue Européenne d’histoire*, August 2022, in press
 
 `2022` “Radical Protest or Shadow Diplomacy: The Decolonization of Zimbabwe and West German Maoism, 1960-1980,” in *Rethinking Social Movements after 68: Selves and Solidarities in West Germany and Beyond* edited by Belinda Davis, Friederike Brühöfener, and Stephen Milder. New York: Berghahn Books, 2022, forthcoming
 

@@ -2,6 +2,8 @@
 
 **Papers Presented**
 
+`2022` "Moving Money as an Act of War? West German Sovereignty, International Embargos, and the Campaign to get Guns to Zimbabwe," 135th Annual Meeting of the American Historical Association, New Orleans/Online (January 6-9/February 21-27)
+
 `2020` "Iranian Students and the MfS: Political-Ideological Diversion, Decolonization, and the Global Cold War," 44th Annual Conference of the German Studies Association, Washington DC (October 1-4)
 
 `2019` “From Bochum to Albania and Around the World: West Germans and the Production of Radio Tirana,” 43rd Annual Conference of the German Studies Association, Portland (October 3-6)
@@ -53,9 +55,13 @@ Left in Divided Germany,” German Historical Institute Transatlantic Doctoral S
 
 **Discussant**
 
+`2022` "Political Currents," Harvard Graduate Student Conference in International History, Cambridge/Online (April 1)
+
 `2018` “East Germany,” The German Historical Institute’s Transatlantic Doctoral Seminar, Berkeley (May 30-June 3)
 
 **Panels Organized**
+
+`2022` With Ned Richardson-Little, "256 Trafficking, Smuggling, and Illicit Border Crossings: Global Perspectives across the 20th Century," 135th Annual Meeting of the American Historical Association, New Orleans/Online (January 6-9/February 21-27)
 
 `2020` With Lauren Stokes, "Stasi Surveillance and Race in the Global Cold War," 44th Annual Conference of the German Studies Association, Washington DC (October 1-4)
 
