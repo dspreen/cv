@@ -2,6 +2,8 @@
 
 **Papers Presented**
 
+`2022` "Illegal Cars and Harbored Combatants: West Germany, South Rhodesia, and the Outsourcing of the Illicit," Verboten, Verrucht, Verpöhnt: Deviance, Crime, and the Illicit in Global German History, Erfurt, Germany (July 7-8)
+
 `2022` "Moving Money as an Act of War? West German Sovereignty, International Embargos, and the Campaign to get Guns to Zimbabwe," 135th Annual Meeting of the American Historical Association, New Orleans/Online (January 6-9/February 21-27)
 
 `2020` "Iranian Students and the MfS: Political-Ideological Diversion, Decolonization, and the Global Cold War," 44th Annual Conference of the German Studies Association, Washington DC (October 1-4)

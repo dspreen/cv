@@ -2,9 +2,10 @@
 
 **Articles and Book Chapters**
 
+`2022` “Radical Protest or Shadow Diplomacy: The Decolonization of Zimbabwe and West German Maoism, 1960-1980,” in *Rethinking Social Movements after 68: Selves and Solidarities in West Germany and Beyond* edited by Belinda Davis, Friederike Brühöfener, and Stephen Milder. New York: Berghahn Books, 238-258
+
 `2022` “Signal Strength Excellent in West Germany: Radio Tirana, European Maoist Internationalism and Its Disintegration in the Global Seventies” in *European Review of History: Revue Européenne d’histoire*, 29:3, 391-416, <https://doi.org/10.1080/13507486.2021.1971625>
 
-`2022` “Radical Protest or Shadow Diplomacy: The Decolonization of Zimbabwe and West German Maoism, 1960-1980,” in *Rethinking Social Movements after 68: Selves and Solidarities in West Germany and Beyond* edited by Belinda Davis, Friederike Brühöfener, and Stephen Milder. New York: Berghahn Books, 2022, in press
 
 
 **Book and Conference Reviews**
