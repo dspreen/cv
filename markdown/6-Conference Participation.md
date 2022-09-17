@@ -2,6 +2,8 @@
 
 **Papers Presented**
 
+`2022` "Aus dem weißen Ideenhimmel: Critiques of Non-Violence in the West German Global Sixties and Seventies," 45th Annual Conference of the German Studies Association, Houston (September 15-18)
+
 `2022` "Illegal Cars and Harbored Combatants: West Germany, South Rhodesia, and the Outsourcing of the Illicit," Verboten, Verrucht, Verpöhnt: Deviance, Crime, and the Illicit in Global German History, Erfurt, Germany (July 7-8)
 
 `2022` "Moving Money as an Act of War? West German Sovereignty, International Embargos, and the Campaign to get Guns to Zimbabwe," 135th Annual Meeting of the American Historical Association, New Orleans/Online (January 6-9/February 21-27)
@@ -57,13 +59,17 @@ Left in Divided Germany,” German Historical Institute Transatlantic Doctoral S
 
 **Discussant**
 
+`2022` "Cold War Commodities and Networks," 45th Annual Conference of the German Studies Association, Houston (September 15-18)
+
 `2022` "Political Currents," Harvard Graduate Student Conference in International History, Cambridge/Online (April 1)
 
 `2018` “East Germany,” The German Historical Institute’s Transatlantic Doctoral Seminar, Berkeley (May 30-June 3)
 
 **Panels Organized**
 
-`2022` With Ned Richardson-Little, "256 Trafficking, Smuggling, and Illicit Border Crossings: Global Perspectives across the 20th Century," 135th Annual Meeting of the American Historical Association, New Orleans/Online (January 6-9/February 21-27)
+`2022` With Paul Steege, "Contesting Gewalt: The Meanings of Violence during Germany's Twentieth Century," 45th Annual Conference of the German Studies Assocation, Houston (September 15-18) 
+
+`2022` With Ned Richardson-Little, "Trafficking, Smuggling, and Illicit Border Crossings: Global Perspectives across the 20th Century," 135th Annual Meeting of the American Historical Association, New Orleans/Online (January 6-9/February 21-27)
 
 `2020` With Lauren Stokes, "Stasi Surveillance and Race in the Global Cold War," 44th Annual Conference of the German Studies Association, Washington DC (October 1-4)
 

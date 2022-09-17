@@ -1,5 +1,11 @@
 ### TEACHING EXPERIENCE
 
+**Harvard University**
+
+* Postwar or Postcolonial Germany: The Three Germanies after 1945 (Lecture Course, Spring 2023)
+* Political Violence in the Twentieth Century (Seminar, Spring 2023)
+* The Academic Job Market: Skills and Strategies (Graduate Seminar, Fall 2022)
+
 **University of Michigan, Instructor of Record**
 
 * The Writing of History: Political Violence in the Twentieth Century (Winter 2018)
