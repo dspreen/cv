@@ -6,7 +6,13 @@
 
 `2022` “Signal Strength Excellent in West Germany: Radio Tirana, European Maoist Internationalism and Its Disintegration in the Global Seventies” in *European Review of History: Revue Européenne d’histoire*, 29:3, 391-416, <https://doi.org/10.1080/13507486.2021.1971625>
 
+**Book Manuscripts in Preparation**
 
+`2023` *Global Maoism, the Cold War Germanies, and the Postcolonial World*
+
+**Article Manuscripts in Preparation**
+
+`2023` "Violence, Women, and the Global History of Maoism"
 
 **Book and Conference Reviews**
 

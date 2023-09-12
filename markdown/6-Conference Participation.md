@@ -2,6 +2,10 @@
 
 **Papers Presented**
 
+`2023` "Utopia in Postwar (West) Germany," Roundtable - Is there Space for Optimsim in German History, 46th Annual Conference of the German Studies Association, Montreal (October 5-8)
+
+`2022` "I don't want to talk about Democracy," No Straight Lines: Peculiar Pasts and Crooked Futures, Ann Arbor (September 29—October 1)
+
 `2022` "Aus dem weißen Ideenhimmel: Critiques of Non-Violence in the West German Global Sixties and Seventies," 45th Annual Conference of the German Studies Association, Houston (September 15-18)
 
 `2022` "Illegal Cars and Harbored Combatants: West Germany, South Rhodesia, and the Outsourcing of the Illicit," Verboten, Verrucht, Verpöhnt: Deviance, Crime, and the Illicit in Global German History, Erfurt, Germany (July 7-8)
