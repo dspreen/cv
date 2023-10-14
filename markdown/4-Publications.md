@@ -12,7 +12,7 @@
 
 **Article Manuscripts in Preparation**
 
-`2023` "Violence, Women, and the Global History of Maoism"
+`2023` "Violence, Women, and Global Maoism in Germany"
 
 **Book and Conference Reviews**
 

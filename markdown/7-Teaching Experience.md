@@ -1,7 +1,6 @@
 ### TEACHING EXPERIENCE
 
 **Harvard University**
-
 * Postwar or Postcolonial Germany: The Three Germanies after 1945 (Lecture Course, Spring 2024)
 * Political Violence in the Twentieth Century (Seminar, Spring 2024)
 * The Academic Job Market: Skills and Strategies (Graduate Seminar, Fall 2023)

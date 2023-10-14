@@ -2,7 +2,7 @@
 
 **Papers Presented**
 
-`2023` "Utopia in Postwar (West) Germany," Roundtable - Is there Space for Optimsim in German History, 46th Annual Conference of the German Studies Association, Montreal (October 5-8)
+`2023` "Howard Brick as Teacher and Mentor," Insurgents and Intellectuals: Thought and Practice on the Left in US History, Ann Arbor (October 5-6)
 
 `2022` "I don't want to talk about Democracy," No Straight Lines: Peculiar Pasts and Crooked Futures, Ann Arbor (September 29—October 1)
 
@@ -70,6 +70,8 @@ Left in Divided Germany,” German Historical Institute Transatlantic Doctoral S
 `2018` “East Germany,” The German Historical Institute’s Transatlantic Doctoral Seminar, Berkeley (May 30-June 3)
 
 **Panels Organized**
+
+`2023` "Is there Room for Optimism in Contemporary German History: A Roundtable on Jennifer Allen’s *Sustainable Utopias: The Art and Politics of Hope in Germany*, Montreal (October 5-8)
 
 `2022` With Paul Steege, "Contesting Gewalt: The Meanings of Violence during Germany's Twentieth Century," 45th Annual Conference of the German Studies Assocation, Houston (September 15-18) 
 
