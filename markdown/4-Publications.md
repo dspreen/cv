@@ -8,11 +8,11 @@
 
 **Book Manuscripts in Preparation**
 
-`2023` *Global Maoism, the Cold War Germanies, and the Postcolonial World*
+`2024` *Global Maoism, the Cold War Germanies, and the Postcolonial World*
 
 **Article Manuscripts in Preparation**
 
-`2023` "Violence, Women, and Global Maoism in Germany"
+`2024` "Violence, Women, and Global Maoism in Germany"
 
 **Book and Conference Reviews**
 

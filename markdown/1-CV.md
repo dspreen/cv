@@ -12,7 +12,7 @@ fontfamily: mathpazo
 fontfamilyoptions: sc, osf
 fontsize: 10pt
 geometry: margin=1in
-jobtitle: Postdoctoral Fellow · Department of History · Harvard University
+jobtitle: Assistant Professor of History · Department of History · Harvard University
 #keywords: R Markdown, academic CV, template
 linkcolor: black
 fontawesome: yes

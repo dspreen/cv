@@ -1,5 +1,7 @@
 ### GRANTS AND FELLOWSHIPS
 
+`2024` Leibniz Summer Fellowship, Center for Contemporary History, Potsdam, Germany
+
 `2018` Transatlantic Doctoral Seminar, German Historical Institute, Washington DC
 
 `2018` Sweetland/Rackham Dissertation Writing Institute, University of Michigan
