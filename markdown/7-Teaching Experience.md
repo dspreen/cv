@@ -2,6 +2,9 @@
 
 **Harvard University**
 
+* What is Global European History? (Conference Course, Spring 2026)
+* Life after Hitler: How Decolonization and Global Cold War shaped the Postwar Germanies (Lecture Course, Spring 2026)
+* How the Germans Embraced Hitler: Politics, Culture & the Death of Democracy in Germany, 1918-1945 (Lecture Course, General Education Program, Fall 2025)
 * Postwar or Postcolonial Germany: The Three Germanies after 1945 (Lecture Course, Spring 2024)
 * Political Violence in the Twentieth Century (Seminar, Spring 2024)
 * The Academic Job Market: Skills and Strategies (Graduate Seminar, Fall 2023)

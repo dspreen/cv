@@ -1,6 +1,18 @@
-### CONFERENCE PARTICIPATION
+### INVITED TALKS AND OTHER INVITED APPEARANCES
+
+`2025` "Untangling Germany's Election Results" A Conversation with the Consul General of Germany to the New England States, Anja von Rosenstiel, Hannes Kerber, Jonathan Laurence, and David Spreen, Clough Center for the Study of Constitutional Democracy, Boston College (February 27) 
+
+`2024` "Albania, China, West German Maoism," Oberseminar für Ost und Südosteuropageschichte, Ludwig-Maximilians-Universität, Munich, Germany (October 17)
+
+`2024` "Global Maoism, the Cold War Germanies, and the Postcolonial World," Institutskolloquium, Leipniz-Center for Contemporary History, Potsdam, Germany (July 11)
+
+### CONFERENCE AND WORKSHOP PARTICIPATION
 
 **Papers Presented**
+
+`2024` "Alte Linke, neue Linke, radikale Linke," Sehepunkte im Wandel – Auf dem Weg zu einer neuen Geschichte der Bundesrepublik?, University of Tübingen, Germany (March 6-8)
+
+`2024` "Why Study the Left in an Age of Rising Fascism," Roundtable at the 47th Annual Conference of the German Studies Association, Atlanta (September 26-29)
 
 `2023` "Howard Brick as Teacher and Mentor," Insurgents and Intellectuals: Thought and Practice on the Left in US History, Ann Arbor (October 5-6)
 

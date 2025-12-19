@@ -2,13 +2,15 @@
 
 **Articles and Book Chapters**
 
+`2025` "Linke" [Left/Leftists] in *Neue Wege zu einer Geschichte der Bundesrepublik* [New Paths Towards a History of the Federal Republic] edited by Sonja Levsen and Claudia Gatzka. Berlin: Suhrkamp, 400-423
+
 `2022` “Radical Protest or Shadow Diplomacy: The Decolonization of Zimbabwe and West German Maoism, 1960-1980,” in *Rethinking Social Movements after 68: Selves and Solidarities in West Germany and Beyond* edited by Belinda Davis, Friederike Brühöfener, and Stephen Milder. New York: Berghahn Books, 238-258
 
 `2022` “Signal Strength Excellent in West Germany: Radio Tirana, European Maoist Internationalism and Its Disintegration in the Global Seventies” in *European Review of History: Revue Européenne d’histoire*, 29:3, 391-416, <https://doi.org/10.1080/13507486.2021.1971625>
 
 **Book Manuscripts in Preparation**
 
-`2024` *Global Maoism, the Cold War Germanies, and the Postcolonial World*
+`2024` *Dear Comrade Mugabe: How Decolonization and Global Cold War Shaped Maoism in Postwar Germany*
 
 **Article Manuscripts in Preparation**
 
