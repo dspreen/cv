@@ -10,11 +10,13 @@
 
 **Book Manuscripts in Preparation**
 
-`2024` *Dear Comrade Mugabe: How Decolonization and Global Cold War Shaped Maoism in Postwar Germany*
+*Dear Comrade Mugabe: How Decolonization and Global Cold War Shaped Maoism in Postwar Germany*
 
 **Article Manuscripts in Preparation**
 
-`2024` "Violence, Women, and Global Maoism in Germany"
+"Globalizing the History of Intelligence in Germany"
+
+"Violence, Women, and Global Maoism in Germany"
 
 **Book and Conference Reviews**
 
